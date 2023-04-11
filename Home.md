@@ -4,10 +4,7 @@ This is a service that gives recommendations for Crypto investment based on csv 
 
 Follow these steps to try it out:
 1. Check out on your machine
-1. Run RecommendationServiceApplication 
-1. Open http://localhost:8080/swagger-ui.html
-
-You can also use this image and run in container:
-emarinova/recommendation-service:latest
+2. Run RecommendationServiceApplication 
+3. Open http://localhost:8080/swagger-ui.html
 
 Enjoy!
